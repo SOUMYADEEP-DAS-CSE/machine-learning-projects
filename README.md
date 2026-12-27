@@ -1,17 +1,15 @@
 # Machine Learning Projects Portfolio
 
-A collection of hands-on Machine Learning and Data Science projects developed using Python. This repository covers the complete machine learning workflow, including data preprocessing, exploratory data analysis, feature engineering, model training, evaluation, ensemble learning, clustering, dimensionality reduction, and recommendation systems.
+A collection of 19 hands-on Machine Learning and Data Science project folders developed using Python. This repository covers various Machine Learning algorithms and techniques, including Regression, Classification, Ensemble Learning, Clustering, Dimensionality Reduction, Anomaly Detection, and Recommendation Systems.
 
-The goal of this repository is to develop practical knowledge of Machine Learning algorithms and apply them to real-world datasets.
-
----
+The main objective of this repository is to gain practical experience in Machine Learning by implementing different algorithms on real-world datasets.
 
 ## Technologies & Tools
 
 - **Programming Language:** Python
 - **Libraries:** NumPy, Pandas, Matplotlib, Seaborn
 - **Machine Learning:** Scikit-learn
-- **Boosting Frameworks:** XGBoost, LightGBM
+- **Boosting Algorithms:** XGBoost, LightGBM
 - **Development Environment:** Jupyter Notebook
 - **Data Visualization:** Matplotlib, Seaborn
 
@@ -21,11 +19,11 @@ The goal of this repository is to develop practical knowledge of Machine Learnin
 
 | Project | Algorithms / Techniques |
 |---|---|
-| Housing Price Prediction | Multiple Linear Regression |
-| Housing Price Prediction with Feature Selection | RFE, Backward Elimination |
-| Used Car Price Prediction | Random Forest Regressor |
-| Used Car Price Prediction | XGBoost Regressor |
-| Used Car Price Prediction | Gradient Boosting Regressor |
+| Housing Price Prediction – Multilinear Regression | Multiple Linear Regression |
+| Multilinear Regression | RFE, Backward Elimination |
+| Used Car Price Prediction – Random Forest | Random Forest Regressor |
+| Used Car Price Prediction – XGBoost | XGBoost Regressor |
+| Used Car Price Prediction – Gradient Boosting | Gradient Boosting Regressor |
 | House Price Prediction | Voting Regressor |
 | Used Car Price Prediction | Stacking Regressor |
 
@@ -34,7 +32,7 @@ The goal of this repository is to develop practical knowledge of Machine Learnin
 | Project | Algorithms / Techniques |
 |---|---|
 | Customer Churn Analysis | Logistic Regression |
-| Employee Attrition Prediction | Ensemble Learning |
+| Employee Attrition Prediction | Ensemble Techniques |
 | Employee Attrition Prediction | Voting Classifier |
 | Employee Attrition Prediction | Stacking Classifier |
 | Income Classification | LightGBM |
@@ -43,18 +41,16 @@ The goal of this repository is to develop practical knowledge of Machine Learnin
 
 | Project | Algorithms / Techniques |
 |---|---|
-| Cereal Product Clustering | K-Means, Hierarchical Clustering, DBSCAN |
-| Academic Profile Analysis | PCA, t-SNE |
-| Anomaly Detection in TripAdvisor Reviews | Isolation Forest, DBSCAN |
+| Clustering Academic Project | K-Means, Hierarchical Clustering, DBSCAN |
+| Dimensionality Reduction | PCA, t-SNE |
+| Anomaly Detection | Isolation Forest, DBSCAN |
 
 ### 4. Recommendation Systems
 
-| Project | Techniques |
+| Project | Algorithms / Techniques |
 |---|---|
-| Movie Recommendation System | Collaborative Filtering |
-| Vegetable Recommendation System | Content-Based Filtering |
-
----
+| Movie Recommender | Collaborative Filtering |
+| Vegetable Recommender | Content-Based Filtering |
 
 ## Repository Structure
 
@@ -63,9 +59,9 @@ machine-learning-projects/
 │
 ├── Anomaly Detection Academic Project/
 ├── Clustering Academic Project/
-├── Collaborative Filtering Recommendation/
+├── Collaborative Filtering Recommendation ( Movie Recommender )/
 ├── Customer Churn Analysis using Logistic Regression/
-├── Dimentionality Reduction Academic Project/
+├── Dimensionality Reduction Academic Project/
 ├── Employee Attrition Prediction Using Ensemble Techniques/
 ├── Employee Attrition Prediction using Stacking Classifier/
 ├── Employee Attrition Prediction using Voting Classifier/
@@ -77,27 +73,28 @@ machine-learning-projects/
 ├── The Movie Recommender using Collaborative Filtering/
 ├── Used Car Price Prediction – Random Forest/
 ├── Used Car Price Prediction – XGBoost/
-├── Used Car Price Prediction using Gradient Boosting/
-├── Used Car Price Prediction using Stacking/
+├── Used Car Price Prediction using Gradient Boosting regressor/
+├── Used Car Price Prediction using Stacking regressor/
 ├── Vegetable Recommender - Content Based Filtering/
 │
 └── README.md
 ```
 
-## Key Machine Learning Concepts Covered
+## Key Concepts Covered
 
 - Data Cleaning and Preprocessing
 - Exploratory Data Analysis (EDA)
-- Feature Engineering
-- Feature Selection
-- Regression and Classification
+- Feature Engineering and Feature Selection
+- Linear and Logistic Regression
 - Decision Trees and Random Forest
 - Ensemble Learning
 - Bagging and Boosting
 - XGBoost and LightGBM
 - Voting and Stacking
-- Clustering Algorithms
-- Dimensionality Reduction
+- K-Means and Hierarchical Clustering
+- DBSCAN Clustering
+- Principal Component Analysis (PCA)
+- t-SNE
 - Anomaly Detection
 - Recommendation Systems
 
@@ -115,13 +112,13 @@ git clone https://github.com/SOUMYADEEP-DAS-CSE/machine-learning-projects.git
 cd machine-learning-projects
 ```
 
-### 3. Install Common Dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 ```
 
-Some projects may require additional libraries, such as:
+For boosting algorithms:
 
 ```bash
 pip install xgboost lightgbm
@@ -133,25 +130,25 @@ pip install xgboost lightgbm
 jupyter notebook
 ```
 
-Open the individual project folder and run its `.ipynb` notebook.
+Open the required project folder and execute its Jupyter Notebook.
 
 ## Learning Objectives
 
-- Understand the fundamentals of Machine Learning.
+- Understand Machine Learning fundamentals and algorithms.
 - Implement different ML algorithms using Python.
-- Compare multiple algorithms and evaluate their performance.
-- Gain practical experience with real-world datasets.
-- Build a foundation for advanced Machine Learning and Data Science.
+- Work with real-world datasets.
+- Perform data preprocessing and feature selection.
+- Train, evaluate, and compare machine learning models.
+- Understand ensemble learning techniques.
+- Develop practical Machine Learning and Data Science skills.
 
 ## Future Improvements
 
 - Add more Machine Learning projects.
 - Improve model performance through hyperparameter tuning.
-- Implement cross-validation and advanced evaluation techniques.
 - Explore Deep Learning and Neural Networks.
-- Deploy selected ML models using Flask or FastAPI.
-
----
+- Deploy selected Machine Learning models using Flask or FastAPI.
+- Add project demonstrations and result visualizations.
 
 ## Author
 
@@ -163,5 +160,4 @@ GitHub: [SOUMYADEEP-DAS-CSE](https://github.com/SOUMYADEEP-DAS-CSE)
 
 ---
 
-*This repository is continuously evolving as I learn, experiment with, and implement new Machine Learning concepts and algorithms.*
-
+*This repository represents my continuous learning journey in Machine Learning and Data Science through practical implementation and experimentation.*
